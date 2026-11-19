@@ -2,7 +2,7 @@
 
 ## Profesor: Norman Beltran 
 
-## Comisión: 87655 - Lunes y Jueves 20 a 22
+## Comisión: 87655 - Lunes y Jueves 19 a 21
 
 
 ### Sitio para aprender estadistica
